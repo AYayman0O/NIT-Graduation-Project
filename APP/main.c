@@ -1,13 +1,11 @@
-#include "LIB/BitMath.h"
-#include "LIB/STd.h"
-#include "MCAL/DIO/DIO.h"
-#include "MCAL/EEPROM/EEPROM.h"
+#include "../LIB/BitMath.h"
+#include "../LIB/STd.h"
+#include "../MCAL/DIO/DIO.h"
+#include "../MCAL/EEPROM/EEPROM.h"
 
-#include "HAL/LCD/LCD.h"
-#include "HAL/KP/KP.h"
+#include "../HAL/LCD/LCD.h"
+#include "../HAL/KP/KP.h"
 #include <util/delay.h>
-
-#include "HAL/KP/KP.h"
 
 
 
@@ -41,9 +39,7 @@ void main(void){
 			L_u8LCDIterator++;
 			HLCd_voidSendData(L_u8TheButtonPressed);
 		}
-
-		// "= pressed"
-		else{
+		else{ // "= pressed"
 
 			// Login state
 			if(L_u8State == 0){
@@ -95,6 +91,7 @@ void main(void){
 
 			}
 
+			//"Resetting the array"
 			L_u8LCDIterator = 0;
 		 	for (int i = 0; i < 16; i++) {
 		 		L_u8LCDStr[i] = 0;
