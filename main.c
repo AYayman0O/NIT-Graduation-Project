@@ -47,7 +47,7 @@ void main(void){
 
 			// Login state
 			if(L_u8State == 0){
-				for(u8 i; i < L_u8LCDIterator; i++){
+				for(u8 i = 0; i < L_u8LCDIterator; i++){
 					L_u8LCDTem[i] = L_u8LCDStr[i];
 				}
 				L_u8State = 1;
@@ -68,8 +68,8 @@ void main(void){
 						HLCD_voidDisplayStr("Password saved!");
 						for(u8 i = 0; i< 16; i++){
 							MEEPROM_voidWriteData(0x00 + i, L_u8LCDStr[i]);
-							L_u8State = 2;
 						}
+						L_u8State = 2;
 
 					} else{
 						HLCD_voidDisplayStr("Try again");
