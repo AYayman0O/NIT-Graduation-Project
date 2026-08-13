@@ -1,0 +1,18 @@
+# Eclipse / GCC Build folders
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.map
+*.hex
+
+# Proteus Simulator junk
+*.pdsbak
+*.log
+*.tre
+*.workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
